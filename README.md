@@ -1,10 +1,5 @@
 # Vesting Vault
 
-Linear ERC-20 vesting vault built on the `boiler-plate` Hardhat starter.
-
-**Expected duration:** ~4-hour take-home  
-**Stack:** Solidity `0.8.24`, Hardhat, OpenZeppelin Contracts
-
 ---
 
 ## Quick start
