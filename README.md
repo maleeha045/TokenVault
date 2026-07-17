@@ -30,8 +30,6 @@ else:                     vested = totalAmount * (now - start) / duration
 releasable = vested - released
 ```
 
-Time source: `block.timestamp`.
-
 ---
 
 ## Design decisions
